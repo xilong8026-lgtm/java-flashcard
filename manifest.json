@@ -1,0 +1,10 @@
+{
+  "name": "Java Flashcards",
+  "short_name": "Java卡片",
+  "description": "Java单词卡片 PWA - 支持日文和中文",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#667eea",
+  "icons": []
+}
